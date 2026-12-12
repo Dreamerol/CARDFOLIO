@@ -9,7 +9,7 @@
 <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/"> 
 
   <img
-    src="https://raw.githubusercontent.com/Dreamerol/CARDFOLIO/c6798070c1ad7d20b97af9c1529dde3eb4d6cab6/MIHAELA%20KOSEVA%20CS%20Goren.jpg"
+    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA%20CS%20Goren.jpg"
     alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • Software Engineering • AI Engineer • Applied Machine Learning • Data Science • Software Engineer • Backend Engineer • REST APIs • Python • C++ • Java • SQL • Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет), Sofia"
     width="100%"/>
 
