@@ -378,13 +378,12 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
----
-
 
 
 
 <br>
 
+<br>
 
 
 
@@ -422,7 +421,10 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 
 
 
-<br><br><br>
+<br>
+<br>
+<br>
+<br>
 
 
 
@@ -448,10 +450,10 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 
 
 
-
-
-<br><br><br>
-
+<br>
+<br>
+<br>
+<br>
 
 
 
