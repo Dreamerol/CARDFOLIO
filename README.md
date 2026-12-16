@@ -135,9 +135,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-<br>
 <br>
 <br>
 <br>
@@ -303,8 +300,6 @@ alt="Mihaela Koseva (Михаела Косева), Sofia University (Софий�
 
 
 
-
-<br>
 <br>
 <br>
 <br>
@@ -400,9 +395,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 
 
 
-
-
-<br>
 <br>
 <br>
 <br>
@@ -429,9 +421,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 
 
 
-
-
-<br>
 <br>
 <br>
 <br>
