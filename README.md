@@ -336,6 +336,9 @@ alt="Mihaela Koseva (Михаела Косева), Sofia University (Софий�
 
 
 
+
+
+
 <div align="center">
 
 <h2>
@@ -345,9 +348,6 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 </h2>
 
 </div>
-
-
-
 
 
 
